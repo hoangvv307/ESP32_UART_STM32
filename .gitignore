@@ -1,20 +1,12 @@
+*.hex
+*.bin
+*.elf
+*.axf
+*.o
+*.d
 Objects/
 Listings/
 
-*.bak
-*.dep
-*.d
-*.crf
-*.o
-*.axf
-*.htm
-*.lnp
-*.sct
-*.map
-*.build_log.htm
-*.scvd
-
 *.uvgui.*
+*.uvguix.*
 *.uvoptx
-
-
